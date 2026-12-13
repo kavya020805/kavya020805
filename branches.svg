@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 284" role="img" aria-labelledby="title">
+  <title id="title">Kavya Chauhan · Software developer and competitive programmer</title>
+  <style>
+    .mono { font: 600 22px 'Courier New',monospace; letter-spacing:1px }
+    .name { font: 700 89px Arial,Helvetica,sans-serif; letter-spacing:-6px }
+    .role { font: 500 26px Arial,Helvetica,sans-serif; letter-spacing:-.6px }
+    .track { stroke:#2548f5; stroke-width:7; fill:none; stroke-linecap:round }
+    .node { fill:#f1efe6; stroke:#2548f5; stroke-width:6 }
+    @media (prefers-reduced-motion:no-preference) {
+      .trace {animation:merge 3.6s ease-in-out both}
+      @keyframes merge {from{stroke-dashoffset:.09}to{stroke-dashoffset:-1}}
+    }
+  </style>
+  <rect width="1100" height="284" fill="#f1efe6"/>
+  <g fill="#191b1d">
+    <text class="mono" x="48" y="62" fill="#2548f5">@kavya020805</text>
+    <text class="name" x="41" y="162">Kavya Chauhan</text>
+    <text class="role" x="48" y="225">Software developer  /  Competitive programmer</text>
+  </g>
+  <g class="track">
+    <path d="M693 150H1110"/>
+    <path id="upper" pathLength="1" d="M693 150H724C788 150 762 53 834 53H890C963 53 927 150 1006 150H1110"/>
+    <path id="lower" pathLength="1" d="M693 150H781C844 150 810 233 886 233H933C1001 233 975 150 1050 150H1110"/>
+  </g>
+  <g stroke="#a6bbff" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray=".085 1.1" stroke-dashoffset=".09">
+    <use href="#upper" class="trace"/>
+    <use href="#lower" class="trace" style="animation-delay:.45s"/>
+  </g>
+  <g class="node">
+    <circle cx="693" cy="150" r="10" fill="#2548f5"/>
+    <circle cx="855" cy="53" r="11"/>
+    <circle cx="849" cy="150" r="11"/>
+    <circle cx="915" cy="233" r="11"/>
+    <circle cx="1050" cy="150" r="12" fill="#2548f5"/>
+  </g>
+</svg>
