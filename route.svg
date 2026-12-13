@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 296" role="img" aria-labelledby="title">
+  <title id="title">A weighted graph from A to F</title>
+  <style>
+    text {font:600 32px Arial,sans-serif;text-anchor:middle;fill:#fff}
+    .weight text {paint-order:stroke;stroke:#2445ed;stroke-width:17;stroke-linejoin:round}
+    .end {fill:#1937c5}
+    @media (prefers-reduced-motion:no-preference) {
+      .ink {animation:draw 1.65s cubic-bezier(.3,.1,.2,1) both}
+      @keyframes draw {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    }
+  </style>
+  <path fill="#2445ed" d="M0 0H1000V296H0Z"/>
+  <g fill="none" stroke="#e6edff" stroke-width="3">
+    <path opacity=".5" d="M100 196 260 74 410 220 585 74 740 220 900 98M100 196 410 220 740 220M260 74H585L900 98"/>
+    <path class="ink" stroke-dasharray="1" pathLength="1" d="M100 196 260 74 410 220 585 74 740 220 900 98M100 196 410 220 740 220M260 74H585L900 98"/>
+  </g>
+  <g class="weight">
+    <text x="180" y="146">2</text><text x="335" y="158">2</text>
+    <text x="498" y="158">3</text><text x="663" y="158">2</text>
+    <text x="820" y="170">4</text><text x="255" y="219">6</text>
+    <text x="423" y="85">7</text><text x="575" y="231">8</text><text x="743" y="97">8</text>
+  </g>
+  <g stroke="#f1efe6" stroke-width="3" fill="#2445ed">
+    <circle cx="100" cy="196" r="34" fill="#f1efe6"/>
+    <circle cx="260" cy="74" r="31"/><circle cx="410" cy="220" r="31"/>
+    <circle cx="585" cy="74" r="31"/><circle cx="740" cy="220" r="31"/>
+    <circle cx="900" cy="98" r="34" fill="#f1efe6"/>
+    <circle cx="900" cy="98" r="45" fill="none" stroke-dasharray="3 7" stroke-width="2"/>
+  </g>
+  <text class="end" x="100" y="207">A</text><text x="260" y="85">B</text>
+  <text x="410" y="231">C</text><text x="585" y="85">D</text>
+  <text x="740" y="231">E</text><text class="end" x="900" y="109">F</text>
+</svg>

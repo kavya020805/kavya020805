@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" role="img" aria-labelledby="title">
+  <title id="title">07 · What's the next line?</title>
+  <defs>
+    <linearGradient id="silk" x2="0.28" y2="1">
+      <stop stop-color="#fffef4"/><stop offset=".38" stop-color="#c8d4ff"/>
+      <stop offset=".62" stop-color="#7793ef"/><stop offset="1" stop-color="#fffdf4"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .thread {animation:write 2s cubic-bezier(.3,.1,.24,1) both}
+      @keyframes write {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    }
+  </style>
+  <path fill="#2445ed" d="M0 0H1000V270H0Z"/>
+  <g fill="#f1efe6">
+    <text x="50" y="52" font-family="monospace" font-size="19" letter-spacing="2">07 / FOLLOW THE THREAD</text>
+    <text x="45" y="142" font-family="Arial,sans-serif" font-weight="bold" font-size="88" letter-spacing="-6">What’s the<tspan x="45" dy="80">next line?</tspan></text>
+  </g>
+  <g stroke="url(#silk)" stroke-width="24" stroke-linecap="round" fill="none">
+    <path d="M609 51L609.1 218"/>
+    <defs>
+      <path id="k" pathLength="1" d="M739 215L610 136 730 49"/>
+      <path id="c" pathLength="1" d="M930 74C830 -18 712 78 777 178Q832 261 938 190"/>
+    </defs>
+    <use href="#k" stroke="#9db3ff"/>
+    <use href="#c" stroke="#9db3ff"/>
+    <use href="#k" class="thread" stroke-dasharray="1"/>
+    <use href="#c" class="thread" stroke-dasharray="1"/>
+  </g>
+</svg>
